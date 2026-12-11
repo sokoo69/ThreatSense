@@ -61,7 +61,7 @@ export const HelpModal: React.FC<HelpModalProps> = ({ isOpen, onClose }) => {
               <span>3. Affective Masking (The Research Premise)</span>
             </div>
             <p className="text-zinc-300 text-[11px] leading-relaxed">
-              An adversary may smile or maintain a placid expression while silently mouthing threats in Bengali (e.g. &ldquo;বোমা&rdquo;, &ldquo;গুলি&rdquo;). Lip reading is <strong>NEVER gated or skipped</strong> by facial emotions. When discrepancy <em>D_cross &ge; 0.40</em> on a calm face, the violet <strong>MASKING DETECTED</strong> state activates.
+              An adversary may smile or maintain a placid expression while silently mouthing threats in Bengali (e.g. &ldquo;মৃত্যু&rdquo;, &ldquo;শত্রু&rdquo;). Lip reading is <strong>NEVER gated or skipped</strong> by facial emotions. When discrepancy <em>D_cross &ge; 0.40</em> on a calm face, the violet <strong>MASKING DETECTED</strong> state activates.
             </p>
           </div>
 

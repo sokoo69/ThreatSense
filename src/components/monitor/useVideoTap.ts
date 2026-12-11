@@ -1,10 +1,10 @@
 import { RefObject, useEffect } from 'react';
 import { monitorStore } from '../../store/useMonitorStore';
 
-const CAPTURE_WIDTH = 640;
+const CAPTURE_WIDTH = 960;
 const JPEG_QUALITY = 0.7;
 /** Raise this if the backend's lip reading needs a higher frame rate. */
-const UPLINK_FPS = 5;
+const UPLINK_FPS = 15;
 
 /** Lets log rows capture this video, and streams it to the backend when one is connected. */
 export function useVideoTap(videoRef: RefObject<HTMLVideoElement | null>, active: boolean) {

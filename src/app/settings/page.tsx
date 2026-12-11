@@ -471,7 +471,7 @@ export default function SettingsPage() {
                 <input
                   type="text"
                   required
-                  placeholder="যেমন: বোমা, হামলা..."
+                  placeholder="যেমন: মৃত্যু, আক্রমণ..."
                   value={newWord}
                   onChange={(e) => setNewWord(e.target.value)}
                   className="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm font-bengali text-slate-200 focus:outline-none focus:border-cyan-500"

@@ -1,0 +1,11 @@
+tensorflow>=2.18          # or tensorflow-cpu. ONE environment for both models
+keras>=3.13               # emotion model was saved by Keras 3.13; the lip model (Keras 2.10 file) is loaded by models.py
+h5py
+numpy
+pillow
+pandas
+matplotlib
+seaborn
+opencv-contrib-python==4.10.0.84     # contrib = landmark model; same pin as your notebook (-headless if no GUI)
+fastapi
+uvicorn[standard]           # WebSocket server for the dashboard (server.py)

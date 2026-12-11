@@ -121,7 +121,7 @@ export function g_volScaling(A_vol: number, volScalingK = 1.0): number {
  *
  * Placeholder Thesis Model:
  *   T_lip = clip( [ 1 - Π (1 - θ_W(w) * conf(w)) ] * g(A_vol) )
- * Using probabilistic soft-or combination so a single high-weight threat word (e.g., বোমা θ_W=0.95)
+ * Using probabilistic soft-or combination so a single high-weight threat word (e.g., মৃত্যু θ_W=0.95)
  * registers decisively, while multiple lesser words compound monotonically.
  */
 export function computeLipThreat(

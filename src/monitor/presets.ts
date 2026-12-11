@@ -19,7 +19,7 @@ export const PRESETS: Preset[] = [
     id: 'normal',
     title: 'Normal Pedestrian',
     face: 'Neutral face',
-    word: 'আসুন',
+    word: 'শান্তি',
     emotions: {
       angry: 0.01,
       disgust: 0.01,
@@ -53,7 +53,7 @@ export const PRESETS: Preset[] = [
     id: 'deception',
     title: 'Deceptive Threat',
     face: 'Smiling face',
-    word: 'বোমা',
+    word: 'মৃত্যু',
     emotions: {
       angry: 0.01,
       disgust: 0,

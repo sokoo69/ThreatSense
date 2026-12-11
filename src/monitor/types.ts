@@ -1,4 +1,4 @@
-import { EmotionProbabilities } from '../engine/types';
+import { EmotionProbabilities, EmotionType } from '../engine/types';
 
 /** A rectangle in normalized video coordinates: every value is 0 to 1. */
 export interface Box {
@@ -6,6 +6,15 @@ export interface Box {
   y: number;
   w: number;
   h: number;
+}
+
+/** One face in view, with the emotion the backend read on it. */
+export interface FaceDetection {
+  box: Box;
+  /** Strongest emotion on this face, or null until the emotion model has run on it. */
+  emotion: EmotionType | null;
+  /** Probability of that emotion, 0 to 1. */
+  confidence: number;
 }
 
 /**
@@ -22,8 +31,13 @@ export interface InferenceFrame {
     emotions: EmotionProbabilities;
     box: Box | null;
   } | null;
+  /**
+   * Every face in view, most confident first. The first one is the face in `face`: the one
+   * being lip-read and scored. Optional: without it only `face.box` is drawn.
+   */
+  faces?: FaceDetection[];
   lip: {
-    /** Decoded Bengali word, e.g. "বোমা". */
+    /** Decoded Bengali word, e.g. "মৃত্যু". */
     word: string;
     /** Latin spelling. Falls back to the built-in vocabulary when omitted. */
     romanized?: string;

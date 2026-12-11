@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "backend": "./Threat_bac/Avail/run_server.command"
   },
   "dependencies": {
     "framer-motion": "^14.1.0",

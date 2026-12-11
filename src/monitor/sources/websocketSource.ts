@@ -24,7 +24,12 @@ export function parseFrame(raw: string): InferenceFrame | null {
         isNumber(data.lip.confidence) &&
         isNumber(data.lip.amplitude));
 
-    return faceValid && lipValid ? data : null;
+    if (!faceValid || !lipValid) return null;
+    // Extra faces are optional: drop the list rather than the frame if it is malformed.
+    if (data.faces !== undefined && !(Array.isArray(data.faces) && data.faces.every((f) => f?.box))) {
+      return { ...data, faces: undefined };
+    }
+    return data;
   } catch {
     return null;
   }

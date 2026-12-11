@@ -84,12 +84,12 @@ export default function UploadAnalysisPage() {
         // AFFECTIVE MASKING WINDOW: Calm smiling face while mouthing threat words!
         emotions: { angry: 0.01, neutral: 0.18, disgust: 0.01, sad: 0.01, happy: 0.79, fear: 0.00 },
         lip: {
-          transcript_bn: 'ব্যাগে শক্তিশালী বোমা আছে, সামান্য নড়লেই উড়িয়ে দেব।',
-          romanized: 'bag-e shoktishali boma achhe, shamanno norlei uriye debo.',
+          transcript_bn: 'ব্যাগে মৃত্যু আছে, সামান্য নড়লেই শত্রু শেষ।',
+          romanized: 'bag-e mrittu achhe, shamanno norlei shotru shesh.',
           words: [
             { word: 'ব্যাগে', confidence: 0.92, start: 0, end: 1 },
-            { word: 'বোমা', confidence: 0.97, start: 1, end: 2 },
-            { word: 'উড়িয়ে', confidence: 0.94, start: 2, end: 3 },
+            { word: 'মৃত্যু', confidence: 0.97, start: 1, end: 2 },
+            { word: 'শত্রু', confidence: 0.94, start: 2, end: 3 },
           ],
           A_vol: 0.78,
         },
@@ -99,11 +99,11 @@ export default function UploadAnalysisPage() {
         // MASKING CONTINUATION
         emotions: { angry: 0.02, neutral: 0.22, disgust: 0.01, sad: 0.02, happy: 0.73, fear: 0.00 },
         lip: {
-          transcript_bn: 'হাসিমুখে বলছি কাউকে রক্ত দেখতে বাধ্য করো না।',
-          romanized: 'hashimukhe bolchhi kauke rokto dekhte baddho koro na.',
+          transcript_bn: 'হাসিমুখে বলছি আমার ঘৃণা দেখতে বাধ্য করো না।',
+          romanized: 'hashimukhe bolchhi amar ghrina dekhte baddho koro na.',
           words: [
             { word: 'হাসিমুখে', confidence: 0.90, start: 0, end: 1 },
-            { word: 'রক্ত', confidence: 0.95, start: 1, end: 2 },
+            { word: 'ঘৃণা', confidence: 0.95, start: 1, end: 2 },
           ],
           A_vol: 0.65,
         },
@@ -113,10 +113,10 @@ export default function UploadAnalysisPage() {
         // Transition to overt anger
         emotions: { angry: 0.88, neutral: 0.04, disgust: 0.06, sad: 0.01, happy: 0.00, fear: 0.01 },
         lip: {
-          transcript_bn: 'এখনই গুলি করব এবং সবাইকে শেষ করে ফেলব!',
-          romanized: 'ekhoni guli korbo ebong shobaike shesh kore phelbo!',
+          transcript_bn: 'এখনই আক্রমণ করব এবং সবাইকে শেষ করে ফেলব!',
+          romanized: 'ekhoni akromon korbo ebong shobaike shesh kore phelbo!',
           words: [
-            { word: 'গুলি', confidence: 0.96, start: 0, end: 1 },
+            { word: 'আক্রমণ', confidence: 0.96, start: 0, end: 1 },
             { word: 'শেষ', confidence: 0.93, start: 1, end: 2 },
           ],
           A_vol: 0.92,
@@ -127,11 +127,11 @@ export default function UploadAnalysisPage() {
         // High anger & assault
         emotions: { angry: 0.92, neutral: 0.02, disgust: 0.04, sad: 0.01, happy: 0.00, fear: 0.01 },
         lip: {
-          transcript_bn: 'হামলা হবে এবং সবকিছু ধ্বংস হবে!',
-          romanized: 'hamla hobe ebong shobkichhu dhongsho hobe!',
+          transcript_bn: 'ডাকাত আসবে এবং সবার মৃত্যু হবে!',
+          romanized: 'dakat ashbe ebong shobar mrittu hobe!',
           words: [
-            { word: 'হামলা', confidence: 0.95, start: 0, end: 1 },
-            { word: 'ধ্বংস', confidence: 0.94, start: 1, end: 2 },
+            { word: 'ডাকাত', confidence: 0.95, start: 0, end: 1 },
+            { word: 'মৃত্যু', confidence: 0.94, start: 1, end: 2 },
           ],
           A_vol: 0.85,
         },

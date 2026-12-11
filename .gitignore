@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# backend (Threat_bac): environments, big model files, run outputs
+Threat_bac/**/venv/
+Threat_bac/**/venv_mac/
+Threat_bac/**/__pycache__/
+Threat_bac/**/*.keras
+Threat_bac/**/assets/*.caffemodel
+Threat_bac/**/assets/*.yaml
+Threat_bac/**/assets/*.prototxt
+Threat_bac/**/events.jsonl
+Threat_bac/**/reports/

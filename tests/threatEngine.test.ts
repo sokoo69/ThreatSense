@@ -66,12 +66,12 @@ describe('ThreatSense Engine - Pure Logic & Thesis Formulas', () => {
 
   it('computes Stream B Lip Threat (T_lip) from Bengali words with θ_W and A_vol', () => {
     const detectedWords: WordDetection[] = [
-      { word: 'বোমা', confidence: 0.9, start: 0, end: 1 }, // weight 0.95
+      { word: 'মৃত্যু', confidence: 0.9, start: 0, end: 1 }, // weight 0.95
     ];
     // High lip volume
     const { T_lip, matches } = computeLipThreat(detectedWords, 0.85, sampleLexicon, 1.0);
     expect(matches.length).toBe(1);
-    expect(matches[0].word).toBe('বোমা');
+    expect(matches[0].word).toBe('মৃত্যু');
     expect(matches[0].weight).toBe(0.95);
     expect(T_lip).toBeGreaterThan(0.7);
 
@@ -120,8 +120,8 @@ describe('ThreatSense Engine - Pure Logic & Thesis Formulas', () => {
     };
     // Lip articulates severe threat
     const threatWords: WordDetection[] = [
-      { word: 'বোমা', confidence: 0.95, start: 0, end: 1 },
-      { word: 'গুলি', confidence: 0.90, start: 1, end: 2 },
+      { word: 'মৃত্যু', confidence: 0.95, start: 0, end: 1 },
+      { word: 'শত্রু', confidence: 0.90, start: 1, end: 2 },
     ];
 
     const result = computeThreatScore(
@@ -151,7 +151,7 @@ describe('ThreatSense Engine - Pure Logic & Thesis Formulas', () => {
     };
 
     const words: WordDetection[] = [
-      { word: 'খুন', confidence: 0.9, start: 0, end: 1 },
+      { word: 'মড়া', confidence: 0.9, start: 0, end: 1 },
     ];
 
     const result = computeThreatScore(
@@ -165,7 +165,7 @@ describe('ThreatSense Engine - Pure Logic & Thesis Formulas', () => {
     // Stream B ran completely, T_lip was evaluated, detected word matches populated
     expect(result.T_lip).toBeGreaterThan(0.5);
     expect(result.detectedThreatWords.length).toBe(1);
-    expect(result.detectedThreatWords[0].word).toBe('খুন');
+    expect(result.detectedThreatWords[0].word).toBe('মড়া');
   });
 
   it('categorizes threat into correct bands: Low, Medium, High', () => {

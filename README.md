@@ -9,7 +9,7 @@ ThreatSense is a security-operations-center (SOC) grade real-time threat intelli
 ## 🔬 Research Premise: Affective Masking & The Zero-Gating Invariant
 
 ### The Threat Model
-High-risk perpetrators, interrogators, or deceivers frequently display **Affective Masking**: an attacker maintains an impassive, pleasant, or smiling exterior ($\text{face} \in \{\text{neutral}, \text{happy}\}$) while silently mouthing a lethal or hostile threat in Bengali (e.g., mouthing *"বোমা"* or *"সবাইকে শেষ করব"*).
+High-risk perpetrators, interrogators, or deceivers frequently display **Affective Masking**: an attacker maintains an impassive, pleasant, or smiling exterior ($\text{face} \in \{\text{neutral}, \text{happy}\}$) while silently mouthing a lethal or hostile threat in Bengali (e.g., mouthing *"মৃত্যু"* or *"শত্রু"*).
 
 ### The Zero-Gating Invariant
 In traditional multi-modal pipelines, facial emotion models often act as an early-exit gate — if the face appears calm, lip reading is skipped. **In ThreatSense, lip reading is NEVER gated or skipped by facial emotion.** Both streams run concurrently on every surveillance frame window, and the core predictive signal is the **Cross-Modal Discrepancy ($D_{\text{cross}}$)** between verbal hostility and facial affect.
@@ -67,7 +67,7 @@ Set one environment variable and restart. With it unset, the dashboard runs on s
 NEXT_PUBLIC_STREAM_WS_URL=ws://localhost:8000/ws/stream npm run dev
 ```
 
-The browser sends each video frame as one **binary JPEG** message (5 per second, set by `UPLINK_FPS` in `src/components/monitor/useVideoTap.ts`). The backend replies with one **JSON** message per analyzed window. The full contract is `InferenceFrame` in [`src/monitor/types.ts`](src/monitor/types.ts):
+The browser sends each video frame as one **binary JPEG** message (15 per second, set by `UPLINK_FPS` in `src/components/monitor/useVideoTap.ts`). The backend replies with one **JSON** message per analyzed window. The full contract is `InferenceFrame` in [`src/monitor/types.ts`](src/monitor/types.ts):
 
 ```json
 {
@@ -77,7 +77,7 @@ The browser sends each video frame as one **binary JPEG** message (5 per second,
     "box": { "x": 0.38, "y": 0.14, "w": 0.23, "h": 0.52 }
   },
   "lip": {
-    "word": "বোমা",
+    "word": "মৃত্যু",
     "confidence": 0.93,
     "amplitude": 0.6,
     "box": { "x": 0.45, "y": 0.47, "w": 0.1, "h": 0.1 }
@@ -104,7 +104,7 @@ Critical and Deception compare both streams, so they cannot fire with a stream s
 ## 🇧🇩 Bengali Language & Phonetics
 - **Noto Sans Bengali**: Rendered with proper vowel signs, conjuncts (যুক্তাক্ষর), and halant ligatures.
 - **UTF-8 BOM CSV Export**: History and offline surveillance logs export with `\uFEFF` byte order mark so Excel displays Bengali text properly without character distortion.
-- **Threat Lexicon**: 26 authentic research-graded Bengali tokens in [`src/data/lexicon.bn.json`](src/data/lexicon.bn.json).
+- **Threat Lexicon**: 15 weighted threat words in [`src/data/lexicon.bn.json`](src/data/lexicon.bn.json). Every one is a word the backend lip model can output; the model knows only the 503 words in `Threat_bac/Avail/models/lexicon.json`, and their English meanings are in [`src/data/modelWords.bn.json`](src/data/modelWords.bn.json). A threat word the model cannot output can never be detected.
 
 ---
 

@@ -1,0 +1,3559 @@
+[
+{
+"word": "দিন",
+"translation": "Day",
+"variants": [
+"দিন"
+]
+},
+{
+"word": "রাত",
+"translation": "Night",
+"variants": [
+"রাত"
+]
+},
+{
+"word": "মানুষ",
+"translation": "Person",
+"variants": [
+"মানুষ"
+]
+},
+{
+"word": "ফুল",
+"translation": "Flower",
+"variants": [
+"ফুল"
+]
+},
+{
+"word": "বই",
+"translation": "Book",
+"variants": [
+"বই"
+]
+},
+{
+"word": "শিক্ষা",
+"translation": "Education",
+"variants": [
+"শিক্ষা"
+]
+},
+{
+"word": "বাংলা",
+"translation": "Bengali",
+"variants": [
+"বাংলা"
+]
+},
+{
+"word": "স্কুল",
+"translation": "School",
+"variants": [
+"স্কুল"
+]
+},
+{
+"word": "কলম",
+"translation": "Pen",
+"variants": [
+"কলম"
+]
+},
+{
+"word": "ছাতা",
+"translation": "Umbrella",
+"variants": [
+"ছাতা"
+]
+},
+{
+"word": "গাড়ি",
+"translation": "Car",
+"variants": [
+"গাডি",
+"গাড়ি"
+]
+},
+{
+"word": "পাখা",
+"translation": "Fan",
+"variants": [
+"পাখা"
+]
+},
+{
+"word": "পথ",
+"translation": "Path",
+"variants": [
+"পথ"
+]
+},
+{
+"word": "বাইক",
+"translation": "Bike",
+"variants": [
+"বাইক"
+]
+},
+{
+"word": "বাস",
+"translation": "Bus",
+"variants": [
+"বাস"
+]
+},
+{
+"word": "ট্রেন",
+"translation": "Train",
+"variants": [
+"ট্রেন"
+]
+},
+{
+"word": "মধু",
+"translation": "Honey",
+"variants": [
+"মধু"
+]
+},
+{
+"word": "সময়",
+"translation": "Time",
+"variants": [
+"সময়"
+]
+},
+{
+"word": "প্রেম",
+"translation": "Love",
+"variants": [
+"প্রেম"
+]
+},
+{
+"word": "সহযোগিতা",
+"translation": "Cooperation",
+"variants": [
+"সহযোগিতা"
+]
+},
+{
+"word": "খোকা",
+"translation": "Boy",
+"variants": [
+"খোকা"
+]
+},
+{
+"word": "মেয়ে",
+"translation": "Girl",
+"variants": [
+"মেযে",
+"মেয়ে"
+]
+},
+{
+"word": "মা",
+"translation": "Mother",
+"variants": [
+"মা"
+]
+},
+{
+"word": "দাদা",
+"translation": "Grandfather",
+"variants": [
+"দাদা"
+]
+},
+{
+"word": "দিদি",
+"translation": "Sister",
+"variants": [
+"দিদি"
+]
+},
+{
+"word": "দাদী",
+"translation": "Grandmother",
+"variants": [
+"দাদী"
+]
+},
+{
+"word": "বোন",
+"translation": "Sister",
+"variants": [
+"বোন"
+]
+},
+{
+"word": "ভাই",
+"translation": "Brother",
+"variants": [
+"ভাই"
+]
+},
+{
+"word": "গান",
+"translation": "Song",
+"variants": [
+"গান"
+]
+},
+{
+"word": "চিঠি",
+"translation": "Letter",
+"variants": [
+"চিঠি"
+]
+},
+{
+"word": "সংগীত",
+"translation": "Music",
+"variants": [
+"সংগীত"
+]
+},
+{
+"word": "হাত",
+"translation": "Hand",
+"variants": [
+"হাত"
+]
+},
+{
+"word": "পা",
+"translation": "Leg",
+"variants": [
+"পা"
+]
+},
+{
+"word": "মাতৃভাষা",
+"translation": "Mother tongue",
+"variants": [
+"মাতৃভাষা"
+]
+},
+{
+"word": "স্বাস্থ্য",
+"translation": "Health",
+"variants": [
+"স্বাস্থ্য"
+]
+},
+{
+"word": "শিক্ষক",
+"translation": "Teacher",
+"variants": [
+"শিক্ষক"
+]
+},
+{
+"word": "শিক্ষিকা",
+"translation": "Female teacher",
+"variants": [
+"শিক্ষিকা"
+]
+},
+{
+"word": "প্রথম",
+"translation": "First",
+"variants": [
+"প্রথম"
+]
+},
+{
+"word": "শেষ",
+"translation": "Last",
+"variants": [
+"শেষ"
+]
+},
+{
+"word": "সম্মান",
+"translation": "Honor",
+"variants": [
+"সম্মান"
+]
+},
+{
+"word": "আত্মবল",
+"translation": "Confidence",
+"variants": [
+"আত্মবল"
+]
+},
+{
+"word": "সাহায্য",
+"translation": "Help",
+"variants": [
+"সাহায্য"
+]
+},
+{
+"word": "আমাদের",
+"translation": "Ours",
+"variants": [
+"আমাদের"
+]
+},
+{
+"word": "তোমাদের",
+"translation": "Yours (plural)",
+"variants": [
+"তোমাদের"
+]
+},
+{
+"word": "আপনি",
+"translation": "You (formal)",
+"variants": [
+"আপনি"
+]
+},
+{
+"word": "আমরা",
+"translation": "We",
+"variants": [
+"আমরা"
+]
+},
+{
+"word": "তুমি",
+"translation": "You (informal)",
+"variants": [
+"তুমি"
+]
+},
+{
+"word": "এটা",
+"translation": "This",
+"variants": [
+"এটা"
+]
+},
+{
+"word": "ওটা",
+"translation": "That",
+"variants": [
+"ওটা"
+]
+},
+{
+"word": "সব",
+"translation": "All",
+"variants": [
+"সব"
+]
+},
+{
+"word": "কিছু",
+"translation": "Something",
+"variants": [
+"কিছু"
+]
+},
+{
+"word": "কিছুই",
+"translation": "Nothing",
+"variants": [
+"কিছুই"
+]
+},
+{
+"word": "বেশি",
+"translation": "More",
+"variants": [
+"বেশি"
+]
+},
+{
+"word": "কম",
+"translation": "Less",
+"variants": [
+"কম"
+]
+},
+{
+"word": "প্রয়োজন",
+"translation": "Need",
+"variants": [
+"প্রযোজন",
+"প্রয়োজন"
+]
+},
+{
+"word": "সহজ",
+"translation": "Easy",
+"variants": [
+"সহজ"
+]
+},
+{
+"word": "কঠিন",
+"translation": "Difficult",
+"variants": [
+"কঠিন"
+]
+},
+{
+"word": "পূর্ণ",
+"translation": "Full",
+"variants": [
+"পূর্ণ"
+]
+},
+{
+"word": "খালি",
+"translation": "Empty",
+"variants": [
+"খালি"
+]
+},
+{
+"word": "সময়",
+"translation": "Time",
+"variants": [
+"সময",
+"সময়"
+]
+},
+{
+"word": "তার",
+"translation": "His/Her",
+"variants": [
+"তার"
+]
+},
+{
+"word": "তাদের",
+"translation": "Their",
+"variants": [
+"তাদের"
+]
+},
+{
+"word": "সপ্তাহ",
+"translation": "Week",
+"variants": [
+"সপ্তাহ"
+]
+},
+{
+"word": "মাস",
+"translation": "Month",
+"variants": [
+"মাস"
+]
+},
+{
+"word": "বছর",
+"translation": "Year",
+"variants": [
+"বছর"
+]
+},
+{
+"word": "পূর্ব",
+"translation": "East",
+"variants": [
+"পূর্ব"
+]
+},
+{
+"word": "পশ্চিম",
+"translation": "West",
+"variants": [
+"পশ্চিম"
+]
+},
+{
+"word": "দক্ষিণ",
+"translation": "South",
+"variants": [
+"দক্ষিণ"
+]
+},
+{
+"word": "মেঘ",
+"translation": "Cloud",
+"variants": [
+"মেঘ"
+]
+},
+{
+"word": "বৃষ্টি",
+"translation": "Rain",
+"variants": [
+"বৃষ্টি"
+]
+},
+{
+"word": "আবহাওয়া",
+"translation": "Weather",
+"variants": [
+"আবহাওযা",
+"আবহাওয়া"
+]
+},
+{
+"word": "তাপমাত্রা",
+"translation": "Temperature",
+"variants": [
+"তাপমাত্রা"
+]
+},
+{
+"word": "গরম",
+"translation": "Hot",
+"variants": [
+"গরম"
+]
+},
+{
+"word": "ঠাণ্ডা",
+"translation": "Cold",
+"variants": [
+"ঠাণ্ডা"
+]
+},
+{
+"word": "পুরোধ",
+"translation": "Leader",
+"variants": [
+"পুরোধ"
+]
+},
+{
+"word": "বউ",
+"translation": "Wife",
+"variants": [
+"বউ"
+]
+},
+{
+"word": "ছেলে",
+"translation": "Son",
+"variants": [
+"ছেলে"
+]
+},
+{
+"word": "কাল",
+"translation": "Yesterday",
+"variants": [
+"কাল"
+]
+},
+{
+"word": "আজ",
+"translation": "Today",
+"variants": [
+"আজ"
+]
+},
+{
+"word": "মামা",
+"translation": "Uncle (maternal)",
+"variants": [
+"মামা"
+]
+},
+{
+"word": "খালা",
+"translation": "Aunt (maternal)",
+"variants": [
+"খালা"
+]
+},
+{
+"word": "চাচা",
+"translation": "Uncle (paternal)",
+"variants": [
+"চাচা"
+]
+},
+{
+"word": "পুঁই",
+"translation": "Malabar spinach",
+"variants": [
+"পুঁই"
+]
+},
+{
+"word": "আমার",
+"translation": "Mine",
+"variants": [
+"আমার"
+]
+},
+{
+"word": "তোমার",
+"translation": "Yours",
+"variants": [
+"তোমার"
+]
+},
+{
+"word": "নানী",
+"translation": "Grandmother (maternal)",
+"variants": [
+"নানী"
+]
+},
+{
+"word": "দাদু",
+"translation": "Grandfather",
+"variants": [
+"দাদু"
+]
+},
+{
+"word": "ঠাকুরদা",
+"translation": "Grandfather (paternal)",
+"variants": [
+"ঠাকুরদা"
+]
+},
+{
+"word": "নাতি",
+"translation": "Grandson",
+"variants": [
+"নাতি"
+]
+},
+{
+"word": "নাতনী",
+"translation": "Granddaughter",
+"variants": [
+"নাতনী"
+]
+},
+{
+"word": "পাখি",
+"translation": "Bird",
+"variants": [
+"পাখি"
+]
+},
+{
+"word": "প্রাণী",
+"translation": "Animal",
+"variants": [
+"প্রাণী"
+]
+},
+{
+"word": "ফল",
+"translation": "Fruit",
+"variants": [
+"ফল"
+]
+},
+{
+"word": "সবজি",
+"translation": "Vegetable",
+"variants": [
+"সবজি"
+]
+},
+{
+"word": "আঙুর",
+"translation": "Grapes",
+"variants": [
+"আঙুর"
+]
+},
+{
+"word": "কলা",
+"translation": "Banana",
+"variants": [
+"কলা"
+]
+},
+{
+"word": "আপেল",
+"translation": "Apple",
+"variants": [
+"আপেল"
+]
+},
+{
+"word": "আম",
+"translation": "Mango",
+"variants": [
+"আম"
+]
+},
+{
+"word": "লীচু",
+"translation": "Lychee",
+"variants": [
+"লীচু"
+]
+},
+{
+"word": "কাঁঠাল",
+"translation": "Jackfruit",
+"variants": [
+"কাঁঠাল"
+]
+},
+{
+"word": "পেঁপে",
+"translation": "Papaya",
+"variants": [
+"পেঁপে"
+]
+},
+{
+"word": "আমড়া",
+"translation": "Hog plum",
+"variants": [
+"আমডা",
+"আমড়া"
+]
+},
+{
+"word": "আমরূল",
+"translation": "Sorrel",
+"variants": [
+"আমরূল"
+]
+},
+{
+"word": "কদম",
+"translation": "Kadam flower",
+"variants": [
+"কদম"
+]
+},
+{
+"word": "বেগুন",
+"translation": "Eggplant",
+"variants": [
+"বেগুন"
+]
+},
+{
+"word": "মুলা",
+"translation": "Radish",
+"variants": [
+"মুলা"
+]
+},
+{
+"word": "গাজর",
+"translation": "Carrot",
+"variants": [
+"গাজর"
+]
+},
+{
+"word": "বাঁধাকপি",
+"translation": "Cabbage",
+"variants": [
+"বাঁধাকপি"
+]
+},
+{
+"word": "চিনি",
+"translation": "Sugar",
+"variants": [
+"চিনি"
+]
+},
+{
+"word": "পনির",
+"translation": "Cheese",
+"variants": [
+"পনির"
+]
+},
+{
+"word": "ঘি",
+"translation": "Clarified butter (ghee)",
+"variants": [
+"ঘি"
+]
+},
+{
+"word": "তেল",
+"translation": "Oil",
+"variants": [
+"তেল"
+]
+},
+{
+"word": "লবণ",
+"translation": "Salt",
+"variants": [
+"লবণ"
+]
+},
+{
+"word": "মরিচ",
+"translation": "Chili",
+"variants": [
+"মরিচ"
+]
+},
+{
+"word": "জিরা",
+"translation": "Cumin",
+"variants": [
+"জিরা"
+]
+},
+{
+"word": "হলুদ",
+"translation": "Turmeric",
+"variants": [
+"হলুদ"
+]
+},
+{
+"word": "ধনিয়া",
+"translation": "Coriander",
+"variants": [
+"ধনিযা",
+"ধনিয়া"
+]
+},
+{
+"word": "তামাক",
+"translation": "Tobacco",
+"variants": [
+"তামাক"
+]
+},
+{
+"word": "বিদ্যুত",
+"translation": "Electricity",
+"variants": [
+"বিদ্যুত"
+]
+},
+{
+"word": "বিদ্যালয়",
+"translation": "School",
+"variants": [
+"বিদ্যালয",
+"বিদ্যালয়"
+]
+},
+{
+"word": "বিশ্ববিদ্যালয়",
+"translation": "University",
+"variants": [
+"বিশ্ববিদ্যালয",
+"বিশ্ববিদ্যালয়"
+]
+},
+{
+"word": "কুসুম",
+"translation": "Saffron",
+"variants": [
+"কুসুম"
+]
+},
+{
+"word": "পাতা",
+"translation": "Leaf",
+"variants": [
+"পাতা"
+]
+},
+{
+"word": "মেট্রো",
+"translation": "Metro",
+"variants": [
+"মেট্রো"
+]
+},
+{
+"word": "শখ",
+"translation": "Hobby",
+"variants": [
+"শখ"
+]
+},
+{
+"word": "বাসা",
+"translation": "Home",
+"variants": [
+"বাসা"
+]
+},
+{
+"word": "ফ্ল্যাট",
+"translation": "Flat",
+"variants": [
+"ফ্ল্যাট"
+]
+},
+{
+"word": "বাড়ি",
+"translation": "House",
+"variants": [
+"বাডি",
+"বাড়ি"
+]
+},
+{
+"word": "খাবার",
+"translation": "Food",
+"variants": [
+"খাবার"
+]
+},
+{
+"word": "খেত",
+"translation": "Field",
+"variants": [
+"খেত"
+]
+},
+{
+"word": "বাগান",
+"translation": "Garden",
+"variants": [
+"বাগান"
+]
+},
+{
+"word": "গাছ",
+"translation": "Tree",
+"variants": [
+"গাছ"
+]
+},
+{
+"word": "পুষ্প",
+"translation": "Flower",
+"variants": [
+"পুষ্প"
+]
+},
+{
+"word": "পালা",
+"translation": "Turn",
+"variants": [
+"পালা"
+]
+},
+{
+"word": "মেথি",
+"translation": "Fenugreek",
+"variants": [
+"মেথি"
+]
+},
+{
+"word": "সরিষা",
+"translation": "Mustard",
+"variants": [
+"সরিষা"
+]
+},
+{
+"word": "পরিবার",
+"translation": "Family",
+"variants": [
+"পরিবার"
+]
+},
+{
+"word": "সুরুচি",
+"translation": "Taste",
+"variants": [
+"সুরুচি"
+]
+},
+{
+"word": "বাবা",
+"translation": "Father",
+"variants": [
+"বাবা"
+]
+},
+{
+"word": "ছোট বোন",
+"translation": "Younger sister",
+"variants": [
+"ছোট বোন"
+]
+},
+{
+"word": "ছোট ভাই",
+"translation": "Younger brother",
+"variants": [
+"ছোট ভাই"
+]
+},
+{
+"word": "আদা",
+"translation": "Ginger",
+"variants": [
+"আদা"
+]
+},
+{
+"word": "নানা",
+"translation": "Grandfather (maternal)",
+"variants": [
+"নানা"
+]
+},
+{
+"word": "পেঁয়াজ",
+"translation": "Onion",
+"variants": [
+"পেঁযাজ",
+"পেঁয়াজ"
+]
+},
+{
+"word": "মৌরি",
+"translation": "Fennel",
+"variants": [
+"মৌরি"
+]
+},
+{
+"word": "মামি",
+"translation": "Aunt (maternal uncle's wife)",
+"variants": [
+"মামি"
+]
+},
+{
+"word": "মাশি",
+"translation": "Aunt (mother's sister)",
+"variants": [
+"মাশি"
+]
+},
+{
+"word": "জিঠু",
+"translation": "Uncle (father's sister's husband)",
+"variants": [
+"জিঠু"
+]
+},
+{
+"word": "পিঁয়াজ",
+"translation": "Onion",
+"variants": [
+"পিঁযাজ",
+"পিঁয়াজ"
+]
+},
+{
+"word": "ভাগ্নী",
+"translation": "Niece",
+"variants": [
+"ভাগ্নী"
+]
+},
+{
+"word": "মেঝ",
+"translation": "Middle",
+"variants": [
+"মেঝ"
+]
+},
+{
+"word": "রসুন",
+"translation": "Garlic",
+"variants": [
+"রসুন"
+]
+},
+{
+"word": "বাদল",
+"translation": "Rainy season",
+"variants": [
+"বাদল"
+]
+},
+{
+"word": "ঝরা",
+"translation": "Fall",
+"variants": [
+"ঝরা"
+]
+},
+{
+"word": "বসন্ত",
+"translation": "Spring",
+"variants": [
+"বসন্ত"
+]
+},
+{
+"word": "গ্রীষ্ম",
+"translation": "Summer",
+"variants": [
+"গ্রীষ্ম"
+]
+},
+{
+"word": "শরৎ",
+"translation": "Autumn",
+"variants": [
+"শরৎ"
+]
+},
+{
+"word": "শীত",
+"translation": "Winter",
+"variants": [
+"শীত"
+]
+},
+{
+"word": "কফি",
+"translation": "Coffee",
+"variants": [
+"কফি"
+]
+},
+{
+"word": "মিষ্টি",
+"translation": "Sweet",
+"variants": [
+"মিষ্টি"
+]
+},
+{
+"word": "নুন",
+"translation": "Salt",
+"variants": [
+"নুন"
+]
+},
+{
+"word": "মুরি",
+"translation": "Puffed rice",
+"variants": [
+"মুরি"
+]
+},
+{
+"word": "আলু",
+"translation": "Potato",
+"variants": [
+"আলু"
+]
+},
+{
+"word": "ঘড়ি",
+"translation": "Clock",
+"variants": [
+"ঘডি",
+"ঘড়ি"
+]
+},
+{
+"word": "মিনিট",
+"translation": "Minute",
+"variants": [
+"মিনিট"
+]
+},
+{
+"word": "সেকেন্ড",
+"translation": "Second",
+"variants": [
+"সেকেন্ড"
+]
+},
+{
+"word": "অধ্যয়ন",
+"translation": "Study",
+"variants": [
+"অধ্যযন",
+"অধ্যয়ন"
+]
+},
+{
+"word": "কাজ",
+"translation": "Work",
+"variants": [
+"কাজ"
+]
+},
+{
+"word": "বয়স",
+"translation": "Age",
+"variants": [
+"বযস",
+"বয়স"
+]
+},
+{
+"word": "পেশা",
+"translation": "Profession",
+"variants": [
+"পেশা"
+]
+},
+{
+"word": "হাসপাতাল",
+"translation": "Hospital",
+"variants": [
+"হাসপাতাল"
+]
+},
+{
+"word": "পুলিশ",
+"translation": "Police",
+"variants": [
+"পুলিশ"
+]
+},
+{
+"word": "আকাশ",
+"translation": "Sky",
+"variants": [
+"আকাশ"
+]
+},
+{
+"word": "দৃষ্টি",
+"translation": "Sight",
+"variants": [
+"দৃষ্টি"
+]
+},
+{
+"word": "শ্বাস",
+"translation": "Breath",
+"variants": [
+"শ্বাস"
+]
+},
+{
+"word": "খোদা",
+"translation": "God",
+"variants": [
+"খোদা"
+]
+},
+{
+"word": "মানবতা",
+"translation": "Humanity",
+"variants": [
+"মানবতা"
+]
+},
+{
+"word": "সত্য",
+"translation": "Truth",
+"variants": [
+"সত্য"
+]
+},
+{
+"word": "মিথ্যা",
+"translation": "Lie",
+"variants": [
+"মিথ্যা"
+]
+},
+{
+"word": "নাক",
+"translation": "Nose",
+"variants": [
+"নাক"
+]
+},
+{
+"word": "ঘৃণা",
+"translation": "Hatred",
+"variants": [
+"ঘৃণা"
+]
+},
+{
+"word": "সৌন্দর্য",
+"translation": "Beauty",
+"variants": [
+"সৌন্দর্য"
+]
+},
+{
+"word": "আলো",
+"translation": "Light",
+"variants": [
+"আলো"
+]
+},
+{
+"word": "অন্ধকার",
+"translation": "Darkness",
+"variants": [
+"অন্ধকার"
+]
+},
+{
+"word": "আকর্ষণ",
+"translation": "Attraction",
+"variants": [
+"আকর্ষণ"
+]
+},
+{
+"word": "প্রশ্ন",
+"translation": "Question",
+"variants": [
+"প্রশ্ন"
+]
+},
+{
+"word": "উত্তর",
+"translation": "Answer",
+"variants": [
+"উত্তর"
+]
+},
+{
+"word": "সমস্যা",
+"translation": "Problem",
+"variants": [
+"সমস্যা"
+]
+},
+{
+"word": "সমাধান",
+"translation": "Solution",
+"variants": [
+"সমাধান"
+]
+},
+{
+"word": "যাত্রা",
+"translation": "Journey",
+"variants": [
+"যাত্রা"
+]
+},
+{
+"word": "বন্ধু",
+"translation": "Friend",
+"variants": [
+"বন্ধু"
+]
+},
+{
+"word": "শত্রু",
+"translation": "Enemy",
+"variants": [
+"শত্রু"
+]
+},
+{
+"word": "বন্ধন",
+"translation": "Bond",
+"variants": [
+"বন্ধন"
+]
+},
+{
+"word": "আসুন",
+"translation": "Let's come",
+"variants": [
+"আসুন"
+]
+},
+{
+"word": "আস",
+"translation": "Come",
+"variants": [
+"আস"
+]
+},
+{
+"word": "যাওয়া",
+"translation": "Go",
+"variants": [
+"যাওযা",
+"যাওয়া"
+]
+},
+{
+"word": "খাওয়া",
+"translation": "Eat",
+"variants": [
+"খাওযা",
+"খাওয়া"
+]
+},
+{
+"word": "পোষ্ট",
+"translation": "Post",
+"variants": [
+"পোষ্ট"
+]
+},
+{
+"word": "শুনা",
+"translation": "Listen",
+"variants": [
+"শুনা"
+]
+},
+{
+"word": "বিদ্যা",
+"translation": "Knowledge",
+"variants": [
+"বিদ্যা"
+]
+},
+{
+"word": "কৃতি",
+"translation": "Achievement",
+"variants": [
+"কৃতি"
+]
+},
+{
+"word": "দুধ",
+"translation": "Milk",
+"variants": [
+"দুধ"
+]
+},
+{
+"word": "নৃত্য",
+"translation": "Dance",
+"variants": [
+"নৃত্য"
+]
+},
+{
+"word": "চিত্র",
+"translation": "Painting",
+"variants": [
+"চিত্র"
+]
+},
+{
+"word": "ফটো",
+"translation": "Photo",
+"variants": [
+"ফটো"
+]
+},
+{
+"word": "ফিল্ম",
+"translation": "Film",
+"variants": [
+"ফিল্ম"
+]
+},
+{
+"word": "নাটক",
+"translation": "Drama",
+"variants": [
+"নাটক"
+]
+},
+{
+"word": "যোগাযোগ",
+"translation": "Communication",
+"variants": [
+"যোগাযোগ"
+]
+},
+{
+"word": "মোবাইল",
+"translation": "Mobile",
+"variants": [
+"মোবাইল"
+]
+},
+{
+"word": "ইন্টারনেট",
+"translation": "Internet",
+"variants": [
+"ইন্টারনেট"
+]
+},
+{
+"word": "আইন",
+"translation": "Law",
+"variants": [
+"আইন"
+]
+},
+{
+"word": "অপরাধ",
+"translation": "Crime",
+"variants": [
+"অপরাধ"
+]
+},
+{
+"word": "বিচার",
+"translation": "Justice",
+"variants": [
+"বিচার"
+]
+},
+{
+"word": "রাজনীতি",
+"translation": "Politics",
+"variants": [
+"রাজনীতি"
+]
+},
+{
+"word": "ধর্ম",
+"translation": "Religion",
+"variants": [
+"ধর্ম"
+]
+},
+{
+"word": "সম্পত্তি",
+"translation": "Property",
+"variants": [
+"সম্পত্তি"
+]
+},
+{
+"word": "দান",
+"translation": "Donation",
+"variants": [
+"দান"
+]
+},
+{
+"word": "পানি",
+"translation": "Water",
+"variants": [
+"পানি"
+]
+},
+{
+"word": "চিকিৎসা",
+"translation": "Treatment",
+"variants": [
+"চিকিৎসা"
+]
+},
+{
+"word": "নার্স",
+"translation": "Nurse",
+"variants": [
+"নার্স"
+]
+},
+{
+"word": "ডেন্টিস্ট",
+"translation": "Dentist",
+"variants": [
+"ডেন্টিস্ট"
+]
+},
+{
+"word": "অফিস",
+"translation": "Office",
+"variants": [
+"অফিস"
+]
+},
+{
+"word": "চাকরি",
+"translation": "Job",
+"variants": [
+"চাকরি"
+]
+},
+{
+"word": "ব্যবসা",
+"translation": "Business",
+"variants": [
+"ব্যবসা"
+]
+},
+{
+"word": "মুদ্রা",
+"translation": "Currency",
+"variants": [
+"মুদ্রা"
+]
+},
+{
+"word": "টাকা",
+"translation": "Money",
+"variants": [
+"টাকা"
+]
+},
+{
+"word": "আয়",
+"translation": "Income",
+"variants": [
+"আয",
+"আয়"
+]
+},
+{
+"word": "ব্যয়",
+"translation": "Expense",
+"variants": [
+"ব্যয",
+"ব্যয়"
+]
+},
+{
+"word": "ব্যাংক",
+"translation": "Bank",
+"variants": [
+"ব্যাংক"
+]
+},
+{
+"word": "ঋণ",
+"translation": "Loan",
+"variants": [
+"ঋণ"
+]
+},
+{
+"word": "বীমা",
+"translation": "Insurance",
+"variants": [
+"বীমা"
+]
+},
+{
+"word": "বাজার",
+"translation": "Market",
+"variants": [
+"বাজার"
+]
+},
+{
+"word": "মাল",
+"translation": "Goods",
+"variants": [
+"মাল"
+]
+},
+{
+"word": "দোকান",
+"translation": "Shop",
+"variants": [
+"দোকান"
+]
+},
+{
+"word": "বানিজ্য",
+"translation": "Commerce",
+"variants": [
+"বানিজ্য"
+]
+},
+{
+"word": "পণ্য",
+"translation": "Product",
+"variants": [
+"পণ্য"
+]
+},
+{
+"word": "বাণিজ্যিক",
+"translation": "Commercial",
+"variants": [
+"বাণিজ্যিক"
+]
+},
+{
+"word": "মার্কেট",
+"translation": "Marketplace",
+"variants": [
+"মার্কেট"
+]
+},
+{
+"word": "মজার",
+"translation": "Funny",
+"variants": [
+"মজার"
+]
+},
+{
+"word": "হাসি",
+"translation": "Laughter",
+"variants": [
+"হাসি"
+]
+},
+{
+"word": "বিনোদন",
+"translation": "Entertainment",
+"variants": [
+"বিনোদন"
+]
+},
+{
+"word": "সিনেমা",
+"translation": "Cinema",
+"variants": [
+"সিনেমা"
+]
+},
+{
+"word": "খেলা",
+"translation": "Game",
+"variants": [
+"খেলা"
+]
+},
+{
+"word": "ম্যাচ",
+"translation": "Match",
+"variants": [
+"ম্যাচ"
+]
+},
+{
+"word": "বিজ্ঞান",
+"translation": "Science",
+"variants": [
+"বিজ্ঞান"
+]
+},
+{
+"word": "প্রযুক্তি",
+"translation": "Technology",
+"variants": [
+"প্রযুক্তি"
+]
+},
+{
+"word": "জগত",
+"translation": "World",
+"variants": [
+"জগত"
+]
+},
+{
+"word": "মানব",
+"translation": "Human",
+"variants": [
+"মানব"
+]
+},
+{
+"word": "প্রকৃতি",
+"translation": "Nature",
+"variants": [
+"প্রকৃতি"
+]
+},
+{
+"word": "বিশেষ",
+"translation": "Special",
+"variants": [
+"বিশেষ"
+]
+},
+{
+"word": "সাধারণ",
+"translation": "General",
+"variants": [
+"সাধারণ"
+]
+},
+{
+"word": "সুন্দর",
+"translation": "Beautiful",
+"variants": [
+"সুন্দর"
+]
+},
+{
+"word": "খুব",
+"translation": "Very",
+"variants": [
+"খুব"
+]
+},
+{
+"word": "থামা",
+"translation": "Stop",
+"variants": [
+"থামা"
+]
+},
+{
+"word": "চলা",
+"translation": "Walk",
+"variants": [
+"চলা"
+]
+},
+{
+"word": "হাঁটা",
+"translation": "Walk",
+"variants": [
+"হাঁটা"
+]
+},
+{
+"word": "দৌড়া",
+"translation": "Run",
+"variants": [
+"দৌডা",
+"দৌড়া"
+]
+},
+{
+"word": "বাজা",
+"translation": "Play music",
+"variants": [
+"বাজা"
+]
+},
+{
+"word": "নাচ",
+"translation": "Dance",
+"variants": [
+"নাচ"
+]
+},
+{
+"word": "গাঁওয়া",
+"translation": "Sing",
+"variants": [
+"গাঁওযা",
+"গাঁওয়া"
+]
+},
+{
+"word": "বলা",
+"translation": "Speak",
+"variants": [
+"বলা"
+]
+},
+{
+"word": "শোনা",
+"translation": "Listen",
+"variants": [
+"শোনা"
+]
+},
+{
+"word": "দেখা",
+"translation": "See",
+"variants": [
+"দেখা"
+]
+},
+{
+"word": "মন্না",
+"translation": "Observe",
+"variants": [
+"মন্না"
+]
+},
+{
+"word": "স্পর্শ",
+"translation": "Touch",
+"variants": [
+"স্পর্শ"
+]
+},
+{
+"word": "মড়া",
+"translation": "Die",
+"variants": [
+"মডা",
+"মড়া"
+]
+},
+{
+"word": "মিটা",
+"translation": "Finish",
+"variants": [
+"মিটা"
+]
+},
+{
+"word": "গাঢ়া",
+"translation": "Deep",
+"variants": [
+"গাঢা",
+"গাঢ়া"
+]
+},
+{
+"word": "তোলা",
+"translation": "Lift",
+"variants": [
+"তোলা"
+]
+},
+{
+"word": "ঠিক",
+"translation": "Correct",
+"variants": [
+"ঠিক"
+]
+},
+{
+"word": "ভুল",
+"translation": "Wrong",
+"variants": [
+"ভুল"
+]
+},
+{
+"word": "পরে",
+"translation": "Later",
+"variants": [
+"পরে"
+]
+},
+{
+"word": "আগে",
+"translation": "Before",
+"variants": [
+"আগে"
+]
+},
+{
+"word": "এখন",
+"translation": "Now",
+"variants": [
+"এখন"
+]
+},
+{
+"word": "ততক্ষণ",
+"translation": "Until then",
+"variants": [
+"ততক্ষণ"
+]
+},
+{
+"word": "চোখ",
+"translation": "Eye",
+"variants": [
+"চোখ"
+]
+},
+{
+"word": "কান",
+"translation": "Ear",
+"variants": [
+"কান"
+]
+},
+{
+"word": "সন্ধ্যা",
+"translation": "Evening",
+"variants": [
+"সন্ধ্যা"
+]
+},
+{
+"word": "মুখ",
+"translation": "Face",
+"variants": [
+"মুখ"
+]
+},
+{
+"word": "বিকেল",
+"translation": "Afternoon",
+"variants": [
+"বিকেল"
+]
+},
+{
+"word": "রাত্রি",
+"translation": "Night",
+"variants": [
+"রাত্রি"
+]
+},
+{
+"word": "সবে",
+"translation": "Only",
+"variants": [
+"সবে"
+]
+},
+{
+"word": "মাংস",
+"translation": "Meat",
+"variants": [
+"মাংস"
+]
+},
+{
+"word": "কেউ",
+"translation": "Someone",
+"variants": [
+"কেউ"
+]
+},
+{
+"word": "মাছ",
+"translation": "Fish",
+"variants": [
+"মাছ"
+]
+},
+{
+"word": "কেউই",
+"translation": "No one",
+"variants": [
+"কেউই"
+]
+},
+{
+"word": "সবচেয়ে",
+"translation": "Most",
+"variants": [
+"সবচেযে",
+"সবচেয়ে"
+]
+},
+{
+"word": "একজন",
+"translation": "One person",
+"variants": [
+"একজন"
+]
+},
+{
+"word": "দুটি",
+"translation": "Two",
+"variants": [
+"দুটি"
+]
+},
+{
+"word": "তিনটি",
+"translation": "Three",
+"variants": [
+"তিনটি"
+]
+},
+{
+"word": "চারটি",
+"translation": "Four",
+"variants": [
+"চারটি"
+]
+},
+{
+"word": "পাঁচটি",
+"translation": "Five",
+"variants": [
+"পাঁচটি"
+]
+},
+{
+"word": "ছয়টি",
+"translation": "Six",
+"variants": [
+"ছযটি",
+"ছয়টি"
+]
+},
+{
+"word": "সাতটি",
+"translation": "Seven",
+"variants": [
+"সাতটি"
+]
+},
+{
+"word": "আটটি",
+"translation": "Eight",
+"variants": [
+"আটটি"
+]
+},
+{
+"word": "নয়টি",
+"translation": "Nine",
+"variants": [
+"নযটি",
+"নয়টি"
+]
+},
+{
+"word": "দশটি",
+"translation": "Ten",
+"variants": [
+"দশটি"
+]
+},
+{
+"word": "শূন্য",
+"translation": "Zero",
+"variants": [
+"শূন্য"
+]
+},
+{
+"word": "আধ",
+"translation": "Half",
+"variants": [
+"আধ"
+]
+},
+{
+"word": "রূপা",
+"translation": "Silver",
+"variants": [
+"রূপা"
+]
+},
+{
+"word": "দাঁত",
+"translation": "Tooth",
+"variants": [
+"দাঁত"
+]
+},
+{
+"word": "মাথা",
+"translation": "Head",
+"variants": [
+"মাথা"
+]
+},
+{
+"word": "আগামী",
+"translation": "Next",
+"variants": [
+"আগামী"
+]
+},
+{
+"word": "গত",
+"translation": "Previous",
+"variants": [
+"গত"
+]
+},
+{
+"word": "ডিম",
+"translation": "Egg",
+"variants": [
+"ডিম"
+]
+},
+{
+"word": "বাতাস",
+"translation": "Wind",
+"variants": [
+"বাতাস"
+]
+},
+{
+"word": "সোনা",
+"translation": "Gold",
+"variants": [
+"সোনা"
+]
+},
+{
+"word": "চাঁদ",
+"translation": "Moon",
+"variants": [
+"চাঁদ"
+]
+},
+{
+"word": "সূর্য",
+"translation": "Sun",
+"variants": [
+"সূর্য"
+]
+},
+{
+"word": "তারা",
+"translation": "Star",
+"variants": [
+"তারা"
+]
+},
+{
+"word": "মন",
+"translation": "Mind",
+"variants": [
+"মন"
+]
+},
+{
+"word": "ব্যক্তি",
+"translation": "Person",
+"variants": [
+"ব্যক্তি"
+]
+},
+{
+"word": "সমাজ",
+"translation": "Society",
+"variants": [
+"সমাজ"
+]
+},
+{
+"word": "পৃথিবী",
+"translation": "Earth",
+"variants": [
+"পৃথিবী"
+]
+},
+{
+"word": "মহিলা",
+"translation": "Woman",
+"variants": [
+"মহিলা"
+]
+},
+{
+"word": "পুরুষ",
+"translation": "Man",
+"variants": [
+"পুরুষ"
+]
+},
+{
+"word": "দেশ",
+"translation": "Country",
+"variants": [
+"দেশ"
+]
+},
+{
+"word": "রাজ্য",
+"translation": "State",
+"variants": [
+"রাজ্য"
+]
+},
+{
+"word": "শহর",
+"translation": "City",
+"variants": [
+"শহর"
+]
+},
+{
+"word": "গ্রাম",
+"translation": "Village",
+"variants": [
+"গ্রাম"
+]
+},
+{
+"word": "নদী",
+"translation": "River",
+"variants": [
+"নদী"
+]
+},
+{
+"word": "সাগর",
+"translation": "Sea",
+"variants": [
+"সাগর"
+]
+},
+{
+"word": "পাহাড়",
+"translation": "Mountain",
+"variants": [
+"পাহাড",
+"পাহাড়"
+]
+},
+{
+"word": "বন",
+"translation": "Forest",
+"variants": [
+"বন"
+]
+},
+{
+"word": "প্রদেশ",
+"translation": "Province",
+"variants": [
+"প্রদেশ"
+]
+},
+{
+"word": "বিদেশ",
+"translation": "Foreign",
+"variants": [
+"বিদেশ"
+]
+},
+{
+"word": "প্রয়াস",
+"translation": "Effort",
+"variants": [
+"প্রযাস",
+"প্রয়াস"
+]
+},
+{
+"word": "পর্ব",
+"translation": "Episode",
+"variants": [
+"পর্ব"
+]
+},
+{
+"word": "কবিতা",
+"translation": "Poetry",
+"variants": [
+"কবিতা"
+]
+},
+{
+"word": "উপন্যাস",
+"translation": "Novel",
+"variants": [
+"উপন্যাস"
+]
+},
+{
+"word": "গল্প",
+"translation": "Story",
+"variants": [
+"গল্প"
+]
+},
+{
+"word": "প্রবন্ধ",
+"translation": "Essay",
+"variants": [
+"প্রবন্ধ"
+]
+},
+{
+"word": "লেখা",
+"translation": "Writing",
+"variants": [
+"লেখা"
+]
+},
+{
+"word": "পড়া",
+"translation": "Reading",
+"variants": [
+"পডা",
+"পড়া"
+]
+},
+{
+"word": "কোনো",
+"translation": "Any",
+"variants": [
+"কোনো"
+]
+},
+{
+"word": "সবাই",
+"translation": "Everyone",
+"variants": [
+"সবাই"
+]
+},
+{
+"word": "শিক্ষার্থী",
+"translation": "Student",
+"variants": [
+"শিক্ষার্থী"
+]
+},
+{
+"word": "শিক্ষামূলক",
+"translation": "Educational",
+"variants": [
+"শিক্ষামূলক"
+]
+},
+{
+"word": "শিক্ষাপ্রতিষ্ঠান",
+"translation": "Educational institution",
+"variants": [
+"শিক্ষাপ্রতিষ্ঠান"
+]
+},
+{
+"word": "উচ্চ",
+"translation": "High",
+"variants": [
+"উচ্চ"
+]
+},
+{
+"word": "নিম্ন",
+"translation": "Low",
+"variants": [
+"নিম্ন"
+]
+},
+{
+"word": "মধ্য",
+"translation": "Medium",
+"variants": [
+"মধ্য"
+]
+},
+{
+"word": "দূর",
+"translation": "Far",
+"variants": [
+"দূর"
+]
+},
+{
+"word": "কাছ",
+"translation": "Near",
+"variants": [
+"কাছ"
+]
+},
+{
+"word": "সমৃদ্ধি",
+"translation": "Prosperity",
+"variants": [
+"সমৃদ্ধি"
+]
+},
+{
+"word": "দারিদ্র্য",
+"translation": "Poverty",
+"variants": [
+"দারিদ্র্য"
+]
+},
+{
+"word": "বৃদ্ধি",
+"translation": "Growth",
+"variants": [
+"বৃদ্ধি"
+]
+},
+{
+"word": "ক্ষয়",
+"translation": "Decline",
+"variants": [
+"ক্ষয",
+"ক্ষয়"
+]
+},
+{
+"word": "শান্তি",
+"translation": "Peace",
+"variants": [
+"শান্তি"
+]
+},
+{
+"word": "দ্বন্দ্ব",
+"translation": "Conflict",
+"variants": [
+"দ্বন্দ্ব"
+]
+},
+{
+"word": "জীবন",
+"translation": "Life",
+"variants": [
+"জীবন"
+]
+},
+{
+"word": "মৃত্যু",
+"translation": "Death",
+"variants": [
+"মৃত্যু"
+]
+},
+{
+"word": "মিলন",
+"translation": "Union",
+"variants": [
+"মিলন"
+]
+},
+{
+"word": "বিয়ে",
+"translation": "Marriage",
+"variants": [
+"বিযে",
+"বিয়ে"
+]
+},
+{
+"word": "আনন্দ",
+"translation": "Joy",
+"variants": [
+"আনন্দ"
+]
+},
+{
+"word": "দুঃখ",
+"translation": "Sorrow",
+"variants": [
+"দুঃখ"
+]
+},
+{
+"word": "বাচ্চা",
+"translation": "Child",
+"variants": [
+"বাচ্চা"
+]
+},
+{
+"word": "যুবক",
+"translation": "Youth",
+"variants": [
+"যুবক"
+]
+},
+{
+"word": "মৌসুম",
+"translation": "Season",
+"variants": [
+"মৌসুম"
+]
+},
+{
+"word": "শীতকাল",
+"translation": "Winter",
+"variants": [
+"শীতকাল"
+]
+},
+{
+"word": "বসন্তকাল",
+"translation": "Spring",
+"variants": [
+"বসন্তকাল"
+]
+},
+{
+"word": "গ্রীষ্মকাল",
+"translation": "Summer",
+"variants": [
+"গ্রীষ্মকাল"
+]
+},
+{
+"word": "বর্ষাকাল",
+"translation": "Monsoon",
+"variants": [
+"বর্ষাকাল"
+]
+},
+{
+"word": "অনুভব",
+"translation": "Feeling",
+"variants": [
+"অনুভব"
+]
+},
+{
+"word": "অবস্থা",
+"translation": "Condition",
+"variants": [
+"অবস্থা"
+]
+},
+{
+"word": "পরিস্থিতি",
+"translation": "Situation",
+"variants": [
+"পরিস্থিতি"
+]
+},
+{
+"word": "প্রস্থান",
+"translation": "Departure",
+"variants": [
+"প্রস্থান"
+]
+},
+{
+"word": "পৌরস্থিতি",
+"translation": "Urbanity",
+"variants": [
+"পৌরস্থিতি"
+]
+},
+{
+"word": "উদ্যান",
+"translation": "Garden",
+"variants": [
+"উদ্যান"
+]
+},
+{
+"word": "চাষা",
+"translation": "Farmer",
+"variants": [
+"চাষা"
+]
+},
+{
+"word": "এই",
+"translation": "This",
+"variants": [
+"এই"
+]
+},
+{
+"word": "সেগুলো",
+"translation": "Those",
+"variants": [
+"সেগুলো"
+]
+},
+{
+"word": "কোন",
+"translation": "Which",
+"variants": [
+"কোন"
+]
+},
+{
+"word": "কোনটি",
+"translation": "Which one",
+"variants": [
+"কোনটি"
+]
+},
+{
+"word": "কোনগুলি",
+"translation": "Which ones",
+"variants": [
+"কোনগুলি"
+]
+},
+{
+"word": "দফা",
+"translation": "Clause",
+"variants": [
+"দফা"
+]
+},
+{
+"word": "ইসলাম",
+"translation": "Islam",
+"variants": [
+"ইসলাম"
+]
+},
+{
+"word": "নাশীদ",
+"translation": "Nasheed",
+"variants": [
+"নাশীদ"
+]
+},
+{
+"word": "বাস্তবতা",
+"translation": "Reality",
+"variants": [
+"বাস্তবতা"
+]
+},
+{
+"word": "সম্ভাবনা",
+"translation": "Possibility",
+"variants": [
+"সম্ভাবনা"
+]
+},
+{
+"word": "সফর",
+"translation": "Journey",
+"variants": [
+"সফর"
+]
+},
+{
+"word": "মুসাফির",
+"translation": "Traveler",
+"variants": [
+"মুসাফির"
+]
+},
+{
+"word": "দুনিয়া",
+"translation": "World",
+"variants": [
+"দুনিযা",
+"দুনিয়া"
+]
+},
+{
+"word": "শিকার",
+"translation": "Hunting",
+"variants": [
+"শিকার"
+]
+},
+{
+"word": "নামাজ",
+"translation": "Prayer",
+"variants": [
+"নামাজ"
+]
+},
+{
+"word": "সীমানা",
+"translation": "Boundary",
+"variants": [
+"সীমানা"
+]
+},
+{
+"word": "ঠিকানা",
+"translation": "Address",
+"variants": [
+"ঠিকানা"
+]
+},
+{
+"word": "বাতিল",
+"translation": "Cancel",
+"variants": [
+"বাতিল"
+]
+},
+{
+"word": "যাকাত",
+"translation": "Zakat",
+"variants": [
+"যাকাত"
+]
+},
+{
+"word": "বিড়াল",
+"translation": "Cat",
+"variants": [
+"বিডাল",
+"বিড়াল"
+]
+},
+{
+"word": "কুকুর",
+"translation": "Dog",
+"variants": [
+"কুকুর"
+]
+},
+{
+"word": "উট",
+"translation": "Camel",
+"variants": [
+"উট"
+]
+},
+{
+"word": "ঘোড়া",
+"translation": "Horse",
+"variants": [
+"ঘোডা",
+"ঘোড়া"
+]
+},
+{
+"word": "হজ্জ্ব",
+"translation": "Hajj",
+"variants": [
+"হজ্জ্ব"
+]
+},
+{
+"word": "দোয়েল",
+"translation": "Robin (bird)",
+"variants": [
+"দোযেল",
+"দোয়েল"
+]
+},
+{
+"word": "তরমুজ",
+"translation": "Watermelon",
+"variants": [
+"তরমুজ"
+]
+},
+{
+"word": "আখিরাত",
+"translation": "Hereafter",
+"variants": [
+"আখিরাত"
+]
+},
+{
+"word": "অবসান",
+"translation": "End",
+"variants": [
+"অবসান"
+]
+},
+{
+"word": "ইতিহাস",
+"translation": "History",
+"variants": [
+"ইতিহাস"
+]
+},
+{
+"word": "জান্নাত",
+"translation": "Heaven",
+"variants": [
+"জান্নাত"
+]
+},
+{
+"word": "জাহান্নাম",
+"translation": "Hell",
+"variants": [
+"জাহান্নাম"
+]
+},
+{
+"word": "মশারি",
+"translation": "Mosquito net",
+"variants": [
+"মশারি"
+]
+},
+{
+"word": "আরবি",
+"translation": "Arabic",
+"variants": [
+"আরবি"
+]
+},
+{
+"word": "চাদর",
+"translation": "Sheet",
+"variants": [
+"চাদর"
+]
+},
+{
+"word": "কুরআন",
+"translation": "Quran",
+"variants": [
+"কুরআন"
+]
+},
+{
+"word": "প্রবাহ",
+"translation": "Stream",
+"variants": [
+"প্রবাহ"
+]
+},
+{
+"word": "সংকেত",
+"translation": "Signal",
+"variants": [
+"সংকেত"
+]
+},
+{
+"word": "নিরাপদ",
+"translation": "Safe",
+"variants": [
+"নিরাপদ"
+]
+},
+{
+"word": "ধ্রুবক",
+"translation": "Constant",
+"variants": [
+"ধ্রুবক"
+]
+},
+{
+"word": "সংশয়",
+"translation": "Doubt",
+"variants": [
+"সংশয",
+"সংশয়"
+]
+},
+{
+"word": "আক্রমণ",
+"translation": "Attack",
+"variants": [
+"আক্রমণ"
+]
+},
+{
+"word": "মসজিদ",
+"translation": "Mosque",
+"variants": [
+"মসজিদ"
+]
+},
+{
+"word": "মন্দির",
+"translation": "Temple",
+"variants": [
+"মন্দির"
+]
+},
+{
+"word": "গির্জা",
+"translation": "Church",
+"variants": [
+"গির্জা"
+]
+},
+{
+"word": "উপাসনা",
+"translation": "Worship",
+"variants": [
+"উপাসনা"
+]
+},
+{
+"word": "কামনা",
+"translation": "Desire",
+"variants": [
+"কামনা"
+]
+},
+{
+"word": "বাসনা",
+"translation": "Aspiration",
+"variants": [
+"বাসনা"
+]
+},
+{
+"word": "চলক",
+"translation": "Wave",
+"variants": [
+"চলক"
+]
+},
+{
+"word": "যোগ",
+"translation": "Addition",
+"variants": [
+"যোগ"
+]
+},
+{
+"word": "বিয়োগ",
+"translation": "Subtraction",
+"variants": [
+"বিয়োগ"
+]
+},
+{
+"word": "গুন",
+"translation": "Multiplication",
+"variants": [
+"গুন"
+]
+},
+{
+"word": "ভাগ",
+"translation": "Division",
+"variants": [
+"ভাগ"
+]
+},
+{
+"word": "বিভব",
+"translation": "Potential",
+"variants": [
+"বিভব"
+]
+},
+{
+"word": "বিকৃতি",
+"translation": "Distortion",
+"variants": [
+"বিকৃতি"
+]
+},
+{
+"word": "পিরন",
+"translation": "Rotation",
+"variants": [
+"পিরন"
+]
+},
+{
+"word": "প্রতিফলন",
+"translation": "Reflection",
+"variants": [
+"প্রতিফলন"
+]
+},
+{
+"word": "প্রতিসরন",
+"translation": "Refraction",
+"variants": [
+"প্রতিসরন"
+]
+},
+{
+"word": "জৈব",
+"translation": "Organic",
+"variants": [
+"জৈব"
+]
+},
+{
+"word": "রসায়ন",
+"translation": "Chemistry",
+"variants": [
+"রসায়ন"
+]
+},
+{
+"word": "পদার্থ",
+"translation": "Physics",
+"variants": [
+"পদার্থ"
+]
+},
+{
+"word": "জীববিজ্ঞ্যান",
+"translation": "Biology",
+"variants": [
+"জীববিজ্ঞ্যান"
+]
+},
+{
+"word": "গনিত",
+"translation": "Mathematics",
+"variants": [
+"গনিত"
+]
+},
+{
+"word": "ভূগোল",
+"translation": "Geography",
+"variants": [
+"ভূগোল"
+]
+},
+{
+"word": "পরম",
+"translation": "Absolute",
+"variants": [
+"পরম"
+]
+},
+{
+"word": "চরন",
+"translation": "Footstep",
+"variants": [
+"চরন"
+]
+},
+{
+"word": "যুগল",
+"translation": "Couple",
+"variants": [
+"যুগল"
+]
+},
+{
+"word": "চরম",
+"translation": "Extreme",
+"variants": [
+"চরম"
+]
+},
+{
+"word": "গলা",
+"translation": "Throat",
+"variants": [
+"গলা"
+]
+},
+{
+"word": "পেট",
+"translation": "Stomach",
+"variants": [
+"পেট"
+]
+},
+{
+"word": "কোমর",
+"translation": "Waist",
+"variants": [
+"কোমর"
+]
+},
+{
+"word": "চুল",
+"translation": "Hair",
+"variants": [
+"চুল"
+]
+},
+{
+"word": "দাড়ি",
+"translation": "Beard",
+"variants": [
+"দাড়ি"
+]
+},
+{
+"word": "কপাল",
+"translation": "Forehead",
+"variants": [
+"কপাল"
+]
+},
+{
+"word": "নেত্র",
+"translation": "Eye",
+"variants": [
+"নেত্র"
+]
+},
+{
+"word": "ঠোট",
+"translation": "Lip",
+"variants": [
+"ঠোট"
+]
+},
+{
+"word": "বুক",
+"translation": "Chest",
+"variants": [
+"বুক"
+]
+},
+{
+"word": "সাঁতার",
+"translation": "Swimming",
+"variants": [
+"সাঁতার"
+]
+},
+{
+"word": "তড়িৎ",
+"translation": "Electricity",
+"variants": [
+"তড়িৎ"
+]
+},
+{
+"word": "নৌকা",
+"translation": "Boat",
+"variants": [
+"নৌকা"
+]
+},
+{
+"word": "ধান",
+"translation": "Rice (grain)",
+"variants": [
+"ধান"
+]
+},
+{
+"word": "চাল",
+"translation": "Rice (cooked)",
+"variants": [
+"চাল"
+]
+},
+{
+"word": "গম",
+"translation": "Wheat",
+"variants": [
+"গম"
+]
+},
+{
+"word": "পাট",
+"translation": "Jute",
+"variants": [
+"পাট"
+]
+},
+{
+"word": "ডাল",
+"translation": "Pulse",
+"variants": [
+"ডাল"
+]
+},
+{
+"word": "দালাল",
+"translation": "Broker",
+"variants": [
+"দালাল"
+]
+},
+{
+"word": "উকিল",
+"translation": "Lawyer",
+"variants": [
+"উকিল"
+]
+},
+{
+"word": "ডাক্তার",
+"translation": "Doctor",
+"variants": [
+"ডাক্তার"
+]
+},
+{
+"word": "চর",
+"translation": "Sandbank",
+"variants": [
+"চর"
+]
+},
+{
+"word": "চোঁর",
+"translation": "Thief",
+"variants": [
+"চোঁর"
+]
+},
+{
+"word": "ডাকাত",
+"translation": "Robber",
+"variants": [
+"ডাকাত"
+]
+},
+{
+"word": "মাদক",
+"translation": "Drug",
+"variants": [
+"মাদক"
+]
+},
+{
+"word": "সম্রাট",
+"translation": "Emperor",
+"variants": [
+"সম্রাট"
+]
+},
+{
+"word": "বাটপার",
+"translation": "Fraudster",
+"variants": [
+"বাটপার"
+]
+},
+{
+"word": "ঘাট",
+"translation": "Pier",
+"variants": [
+"ঘাট"
+]
+},
+{
+"word": "মাঝি",
+"translation": "Boatman",
+"variants": [
+"মাঝি"
+]
+},
+{
+"word": "কামার",
+"translation": "Blacksmith",
+"variants": [
+"কামার"
+]
+},
+{
+"word": "কুমোর",
+"translation": "Potter",
+"variants": [
+"কুমোর"
+]
+},
+{
+"word": "নাপিত",
+"translation": "Barber",
+"variants": [
+"নাপিত"
+]
+},
+{
+"word": "ধোপা",
+"translation": "Washerman",
+"variants": [
+"ধোপা"
+]
+},
+{
+"word": "সৈনিক",
+"translation": "Soldier",
+"variants": [
+"সৈনিক"
+]
+},
+{
+"word": "যোদ্ধা",
+"translation": "Warrior",
+"variants": [
+"যোদ্ধা"
+]
+},
+{
+"word": "নাবিক",
+"translation": "Sailor",
+"variants": [
+"নাবিক"
+]
+},
+{
+"word": "বিমান",
+"translation": "Airplane",
+"variants": [
+"বিমান"
+]
+},
+{
+"word": "চালক",
+"translation": "Driver",
+"variants": [
+"চালক"
+]
+},
+{
+"word": "নথি",
+"translation": "Document",
+"variants": [
+"নথি"
+]
+},
+{
+"word": "দপ্তর",
+"translation": "Office",
+"variants": [
+"দপ্তর"
+]
+},
+{
+"word": "সূত্র",
+"translation": "Source",
+"variants": [
+"সূত্র"
+]
+},
+{
+"word": "চেয়ার",
+"translation": "Chair",
+"variants": [
+"চেয়ার"
+]
+},
+{
+"word": "টেবিল",
+"translation": "Table",
+"variants": [
+"টেবিল"
+]
+},
+{
+"word": "রিক্সা",
+"translation": "Rickshaw",
+"variants": [
+"রিক্সা"
+]
+},
+{
+"word": "চা",
+"translation": "Tea",
+"variants": [
+"চা"
+]
+},
+{
+"word": "বিড়ি",
+"translation": "Cigarette",
+"variants": [
+"বিড়ি"
+]
+},
+{
+"word": "নাস্তা",
+"translation": "Snack",
+"variants": [
+"নাস্তা"
+]
+},
+{
+"word": "জল",
+"translation": "Water",
+"variants": [
+"জল"
+]
+},
+{
+"word": "হালুয়া",
+"translation": "Sweetmeat (Halwa)",
+"variants": [
+"হালুয়া"
+]
+},
+{
+"word": "রুটি",
+"translation": "Bread",
+"variants": [
+"রুটি"
+]
+},
+{
+"word": "ভাজি",
+"translation": "Fry",
+"variants": [
+"ভাজি"
+]
+},
+{
+"word": "কলিজা",
+"translation": "Liver",
+"variants": [
+"কলিজা"
+]
+},
+{
+"word": "সমুচা",
+"translation": "Samosa",
+"variants": [
+"সমুচা"
+]
+},
+{
+"word": "জিলাপি",
+"translation": "Sweet (Jilapi)",
+"variants": [
+"জিলাপি"
+]
+},
+{
+"word": "মুড়ি",
+"translation": "Puffed rice",
+"variants": [
+"মুড়ি"
+]
+},
+{
+"word": "ছোলা",
+"translation": "Chickpea",
+"variants": [
+"ছোলা"
+]
+},
+{
+"word": "ভোট",
+"translation": "Vote",
+"variants": [
+"ভোট"
+]
+},
+{
+"word": "লুঙ্গি",
+"translation": "Lungi",
+"variants": [
+"লুঙ্গি"
+]
+},
+{
+"word": "হারিকেন",
+"translation": "Hurricane lamp",
+"variants": [
+"হারিকেন"
+]
+},
+{
+"word": "তাস",
+"translation": "Cards",
+"variants": [
+"তাস"
+]
+},
+{
+"word": "ফুঙ্গি",
+"translation": "Fungus",
+"variants": [
+"ফুঙ্গি"
+]
+},
+{
+"word": "পাদুকা",
+"translation": "Footwear",
+"variants": [
+"পাদুকা"
+]
+},
+{
+"word": "হরতন",
+"translation": "Charm",
+"variants": [
+"হরতন"
+]
+},
+{
+"word": "রুইতন",
+"translation": "Thread",
+"variants": [
+"রুইতন"
+]
+},
+{
+"word": "পান",
+"translation": "Betel leaf",
+"variants": [
+"পান"
+]
+},
+{
+"word": "সুপারি",
+"translation": "Betel nut",
+"variants": [
+"সুপারি"
+]
+},
+{
+"word": "বাংলাদেশ",
+"translation": "Bangladesh",
+"variants": [
+"বাংলাদেশ"
+]
+}
+]

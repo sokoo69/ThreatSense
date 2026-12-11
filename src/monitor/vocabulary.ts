@@ -1,43 +1,15 @@
 import lexiconData from '../data/lexicon.bn.json';
+import modelWords from '../data/modelWords.bn.json';
 import { EmotionType, LexiconEntry } from '../engine/types';
 import { WordThreat } from './types';
 
 export const LEXICON = lexiconData as LexiconEntry[];
 
-const TRANSLATIONS: Record<string, string> = {
-  বোমা: 'Bomb',
-  বিস্ফোরক: 'Explosive',
-  ধামাকা: 'Blast',
-  উড়িয়ে: 'Blow up',
-  খুন: 'Kill',
-  মারব: 'Will strike',
-  মার্ডার: 'Murder',
-  জবাই: 'Slaughter',
-  শেষ: 'Finish off',
-  খতম: 'Eliminate',
-  গুলি: 'Shoot',
-  অস্ত্র: 'Weapon',
-  বন্দুক: 'Gun',
-  ছুরি: 'Knife',
-  হামলা: 'Assault',
-  আক্রমণ: 'Attack',
-  আঘাত: 'Strike',
-  আগুন: 'Fire',
-  ধ্বংস: 'Destroy',
-  নাশকতা: 'Sabotage',
-  জিম্মি: 'Hostage',
-  বিষ: 'Poison',
-  রক্ত: 'Blood',
-  আতঙ্ক: 'Terror',
-  ফাঁদ: 'Trap',
-  বিপদ: 'Danger',
-  আসুন: 'Welcome',
-};
-
-/** Harmless words have no lexicon entry, so their spelling lives here. */
-const BENIGN_ROMANIZED: Record<string, string> = {
-  আসুন: 'asun',
-};
+/**
+ * Every word the backend lip model can output (503 words plus spelling variants), with
+ * its English meaning. Copied from Threat_bac/Avail/models/lexicon.json.
+ */
+const MODEL_WORDS = modelWords as Record<string, string>;
 
 export const EMOTION_LABELS: Record<EmotionType, string> = {
   angry: 'Anger',
@@ -59,8 +31,8 @@ export function lookupWord(word: string): {
   const weight = entry?.weight ?? 0;
 
   return {
-    romanized: entry?.romanized ?? BENIGN_ROMANIZED[clean] ?? null,
-    translation: TRANSLATIONS[clean] ?? null,
+    romanized: entry?.romanized ?? null,
+    translation: MODEL_WORDS[clean] ?? null,
     threat: weight >= 0.7 ? 'High' : weight >= 0.4 ? 'Medium' : 'Low',
   };
 }

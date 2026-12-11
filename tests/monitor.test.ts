@@ -52,26 +52,26 @@ describe('operator status', () => {
   });
 
   it('treats the seventh class, surprise, as a real emotion', () => {
-    const result = assess({ ...frameWith('surprise', 'আসুন'), lip: null }, BOTH);
+    const result = assess({ ...frameWith('surprise', 'শান্তি'), lip: null }, BOTH);
     expect(result.emotion?.label).toBe('Surprise');
   });
 
   it('flags a neutral face mouthing a lethal word as deception', () => {
-    expect(assess(frameWith('neutral', 'বোমা'), BOTH).status).toBe('deception');
+    expect(assess(frameWith('neutral', 'মৃত্যু'), BOTH).status).toBe('deception');
   });
 
   it('never calls an angry face safe, even with a harmless word', () => {
-    expect(assess(frameWith('angry', 'আসুন'), BOTH).status).toBe('elevated');
+    expect(assess(frameWith('angry', 'শান্তি'), BOTH).status).toBe('elevated');
   });
 
   it('does not alarm on a dangerous word read with low confidence', () => {
-    expect(assess(frameWith('neutral', 'বোমা', 0.2), BOTH).status).toBe('normal');
+    expect(assess(frameWith('neutral', 'মৃত্যু', 0.2), BOTH).status).toBe('normal');
   });
 
   it('keeps every score inside its status range', () => {
     const emotions = ['angry', 'disgust', 'fear', 'happy', 'neutral', 'sad', 'surprise'] as const;
     for (const emotion of emotions) {
-      for (const word of ['আসুন', 'বিপদ', 'আক্রমণ', 'বোমা']) {
+      for (const word of ['শান্তি', 'শেষ', 'আক্রমণ', 'মৃত্যু']) {
         const { status, score } = assess(frameWith(emotion, word), BOTH);
         const [min, max] = {
           normal: [0, 30],
@@ -125,9 +125,9 @@ describe('never looks safe when nothing is being analyzed', () => {
 
 describe('vocabulary', () => {
   it('maps lexicon weights to threat badges', () => {
-    expect(lookupWord('বোমা')).toMatchObject({ threat: 'High', translation: 'Bomb' });
-    expect(lookupWord('বিপদ').threat).toBe('Medium');
-    expect(lookupWord('আসুন')).toMatchObject({ threat: 'Low', translation: 'Welcome' });
+    expect(lookupWord('মৃত্যু')).toMatchObject({ threat: 'High', translation: 'Death' });
+    expect(lookupWord('শেষ').threat).toBe('Medium');
+    expect(lookupWord('শান্তি')).toMatchObject({ threat: 'Low', translation: 'Peace' });
     expect(lookupWord('অজানা').threat).toBe('Low');
   });
 });
@@ -164,13 +164,13 @@ describe('csv export', () => {
     timestamp: Date.UTC(2026, 10, 2, 10, 42, 15),
     source: '=HYPERLINK("http://evil.test").mp4',
     emotion: 'Happiness',
-    word: 'বোমা',
+    word: 'মৃত্যু',
     romanized: 'boma',
     translation: 'Bomb',
     discrepancy: null,
     score: 91,
     status: 'deception',
-    reason: 'Happiness on the face, but the lips read “বোমা”',
+    reason: 'Happiness on the face, but the lips read “মৃত্যু”',
     snapshot: 'data:image/jpeg;base64,AAAA',
     faceBox: null,
     lipBox: null,
@@ -179,7 +179,7 @@ describe('csv export', () => {
   it('keeps Bengali readable in Excel and leaves the snapshot out', () => {
     const csv = incidentsToCsv([incident]);
     expect(csv.charCodeAt(0)).toBe(0xfeff);
-    expect(csv).toContain('"বোমা"');
+    expect(csv).toContain('"মৃত্যু"');
     expect(csv).not.toContain('base64');
   });
 
@@ -219,8 +219,22 @@ describe('video layout', () => {
 describe('backend messages', () => {
   it('accepts a valid frame and a frame with nobody in view', () => {
     const valid = JSON.stringify(presetFrame('deception', 1000));
-    expect(parseFrame(valid)?.lip?.word).toBe('বোমা');
+    expect(parseFrame(valid)?.lip?.word).toBe('মৃত্যু');
     expect(parseFrame('{"timestamp":1,"face":null,"lip":null}')).not.toBeNull();
+  });
+
+  it('keeps every face in view and drops a malformed face list', () => {
+    const box = { x: 0.1, y: 0.1, w: 0.2, h: 0.3 };
+    const faces = [
+      { box, emotion: 'happy', confidence: 0.9 },
+      { box, emotion: null, confidence: 0 },
+    ];
+    const withFaces = JSON.stringify({ timestamp: 1, face: null, lip: null, faces });
+    expect(parseFrame(withFaces)?.faces).toHaveLength(2);
+
+    const broken = JSON.stringify({ timestamp: 1, face: null, lip: null, faces: [{ emotion: 'happy' }] });
+    expect(parseFrame(broken)).not.toBeNull();
+    expect(parseFrame(broken)?.faces).toBeUndefined();
   });
 
   it.each(['not json', 'null', '{}', '{"timestamp":1,"face":null,"lip":{"word":"x"}}'])(
@@ -252,7 +266,7 @@ describe('store', () => {
 
     const { incidents, assessment } = store.getState();
     expect(incidents).toHaveLength(1);
-    expect(incidents[0]).toMatchObject({ source: 'Live Cam 01', status: 'deception', word: 'বোমা' });
+    expect(incidents[0]).toMatchObject({ source: 'Live Cam 01', status: 'deception', word: 'মৃত্যু' });
     expect(assessment.status).toBe('deception');
   });
 

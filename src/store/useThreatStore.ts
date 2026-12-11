@@ -172,7 +172,7 @@ export const useThreatStore = create<ThreatStoreState>((set, get) => {
     try {
       const s = localStorage.getItem('threatsense_settings');
       if (s) initialSettings = { ...DEFAULT_SETTINGS, ...JSON.parse(s) };
-      const l = localStorage.getItem('threatsense_lexicon');
+      const l = localStorage.getItem('threatsense_lexicon_v2');
       if (l) initialLexiconData = JSON.parse(l);
       const t = localStorage.getItem('threatsense_templates');
       if (t) savedTemplates = JSON.parse(t);
@@ -616,7 +616,7 @@ export const useThreatStore = create<ThreatStoreState>((set, get) => {
         : [...current, entry];
 
       if (typeof window !== 'undefined') {
-        localStorage.setItem('threatsense_lexicon', JSON.stringify(updated));
+        localStorage.setItem('threatsense_lexicon_v2', JSON.stringify(updated));
       }
       set({ lexicon: updated });
       get().tickInference();
@@ -627,7 +627,7 @@ export const useThreatStore = create<ThreatStoreState>((set, get) => {
         item.word === word ? { ...item, weight } : item
       );
       if (typeof window !== 'undefined') {
-        localStorage.setItem('threatsense_lexicon', JSON.stringify(updated));
+        localStorage.setItem('threatsense_lexicon_v2', JSON.stringify(updated));
       }
       set({ lexicon: updated });
       get().tickInference();
@@ -636,7 +636,7 @@ export const useThreatStore = create<ThreatStoreState>((set, get) => {
     deleteLexiconWord: (word) => {
       const updated = get().lexicon.filter((item) => item.word !== word);
       if (typeof window !== 'undefined') {
-        localStorage.setItem('threatsense_lexicon', JSON.stringify(updated));
+        localStorage.setItem('threatsense_lexicon_v2', JSON.stringify(updated));
       }
       set({ lexicon: updated });
       get().tickInference();
@@ -644,7 +644,7 @@ export const useThreatStore = create<ThreatStoreState>((set, get) => {
 
     resetLexicon: () => {
       if (typeof window !== 'undefined') {
-        localStorage.removeItem('threatsense_lexicon');
+        localStorage.removeItem('threatsense_lexicon_v2');
       }
       set({ lexicon: initialLexicon as LexiconEntry[] });
       get().tickInference();

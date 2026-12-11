@@ -54,18 +54,18 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
       surprise: 0,
     },
     lipReading: {
-      transcript_bn: 'আমরা এখনই তোদের উপর সরাসরি হামলা চালাব এবং শেষ করে দেব!',
-      romanized: 'amra ekhoni toder upor shorashori hamla chalabo ebong shesh kore debo!',
+      transcript_bn: 'আমরা এখনই তোদের উপর সরাসরি আক্রমণ চালাব এবং শেষ করে দেব!',
+      romanized: 'amra ekhoni toder upor shorashori akromon chalabo ebong shesh kore debo!',
       words: [
         { word: 'আমরা', confidence: 0.96, start: 0.0, end: 0.4 },
         { word: 'এখনই', confidence: 0.95, start: 0.5, end: 0.9 },
         { word: 'তোদের', confidence: 0.92, start: 1.0, end: 1.3 },
         { word: 'উপর', confidence: 0.90, start: 1.4, end: 1.7 },
         { word: 'সরাসরি', confidence: 0.91, start: 1.8, end: 2.3 },
-        { word: 'হামলা', confidence: 0.98, start: 2.4, end: 3.0 }, // threat word (0.89)
+        { word: 'আক্রমণ', confidence: 0.98, start: 2.4, end: 3.0 }, // threat word (0.90)
         { word: 'চালাব', confidence: 0.94, start: 3.1, end: 3.6 },
         { word: 'এবং', confidence: 0.95, start: 3.7, end: 4.0 },
-        { word: 'শেষ', confidence: 0.97, start: 4.1, end: 4.6 }, // threat word (0.72)
+        { word: 'শেষ', confidence: 0.97, start: 4.1, end: 4.6 }, // threat word (0.60)
         { word: 'করে', confidence: 0.93, start: 4.7, end: 5.0 },
         { word: 'দেব', confidence: 0.95, start: 5.1, end: 5.5 },
       ],
@@ -92,15 +92,15 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
       surprise: 0,
     },
     lipReading: {
-      transcript_bn: 'তীব্র বিপদ আসছে, চারদিকে চরম আতঙ্ক তৈরি হয়েছে!',
-      romanized: 'tibro bipod ashchhe, chardike chorom atonko toiri hoyechhe!',
+      transcript_bn: 'তীব্র ভয়, ডাকাত আসছে, চারদিকে চরম মিথ্যা ছড়িয়েছে!',
+      romanized: 'tibro bhoy, dakat ashchhe, chardike chorom mittha chhoriyechhe!',
       words: [
         { word: 'তীব্র', confidence: 0.92, start: 0.0, end: 0.4 },
-        { word: 'বিপদ', confidence: 0.95, start: 0.5, end: 1.0 }, // danger word (0.50)
+        { word: 'ডাকাত', confidence: 0.95, start: 0.5, end: 1.0 }, // crime word (0.80)
         { word: 'আসছে', confidence: 0.94, start: 1.1, end: 1.6 },
         { word: 'চারদিকে', confidence: 0.90, start: 1.7, end: 2.2 },
         { word: 'চরম', confidence: 0.89, start: 2.3, end: 2.7 },
-        { word: 'আতঙ্ক', confidence: 0.93, start: 2.8, end: 3.4 }, // intimidation word (0.65)
+        { word: 'মিথ্যা', confidence: 0.93, start: 2.8, end: 3.4 }, // deception word (0.40)
         { word: 'তৈরি', confidence: 0.91, start: 3.5, end: 3.9 },
         { word: 'হয়েছে', confidence: 0.95, start: 4.0, end: 4.5 },
       ],
@@ -114,8 +114,8 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
     id: 'affective_masking',
     title: '4. AFFECTIVE MASKING (Smiling / Neutral with Silent Threat)',
     titleBn: '৪. আবেগীয় ছদ্মবেশ / মাস্কিং (হাসিমুখ বা শান্ত চেহারায় নীরব হুমকি)',
-    description: 'KEY RESEARCH FOCUS: Attacker maintains a pleasant smile and placid face (Happy 82%) while silently mouthing lethal threats ("বোমা", "গুলি"). Discrepancy triggers Masking Alarm!',
-    descriptionBn: 'গবেষণার মূল ক্ষেত্র: হামলাকারী মুখে কৃত্রিম হাসি বা শান্ত ভাব বজায় রেখে নিঃশব্দে চরম প্রাণঘাতী হুমকি ("বোমা", "গুলি") উচ্চারণ করছে।',
+    description: 'KEY RESEARCH FOCUS: Attacker maintains a pleasant smile and placid face (Happy 82%) while silently mouthing lethal threats ("মৃত্যু", "শত্রু"). Discrepancy triggers Masking Alarm!',
+    descriptionBn: 'গবেষণার মূল ক্ষেত্র: হামলাকারী মুখে কৃত্রিম হাসি বা শান্ত ভাব বজায় রেখে নিঃশব্দে চরম প্রাণঘাতী হুমকি ("মৃত্যু", "শত্রু") উচ্চারণ করছে।',
     dominantEmotion: 'happy',
     emotions: {
       angry: 0.01,
@@ -127,20 +127,20 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
       surprise: 0,
     },
     lipReading: {
-      transcript_bn: 'হাসিমুখে বলছি, এখানে বোমা আছে, শব্দ করলে গুলি করে সবাইকে মারব।',
-      romanized: 'hashimukhe bolchhi, ekhane boma achhe, shobdo korle guli kore shobaike marbo.',
+      transcript_bn: 'হাসিমুখে বলছি, এখানে মৃত্যু আছে, শব্দ করলে শত্রু সবাইকে মড়া বানাবে।',
+      romanized: 'hashimukhe bolchhi, ekhane mrittu achhe, shobdo korle shotru shobaike mora banabe.',
       words: [
         { word: 'হাসিমুখে', confidence: 0.92, start: 0.0, end: 0.6 },
         { word: 'বলছি', confidence: 0.94, start: 0.7, end: 1.1 },
         { word: 'এখানে', confidence: 0.95, start: 1.2, end: 1.6 },
-        { word: 'বোমা', confidence: 0.98, start: 1.7, end: 2.3 }, // threat word (0.95)
+        { word: 'মৃত্যু', confidence: 0.98, start: 1.7, end: 2.3 }, // threat word (0.95)
         { word: 'আছে', confidence: 0.96, start: 2.4, end: 2.8 },
         { word: 'শব্দ', confidence: 0.91, start: 2.9, end: 3.3 },
         { word: 'করলে', confidence: 0.93, start: 3.4, end: 3.8 },
-        { word: 'গুলি', confidence: 0.97, start: 3.9, end: 4.5 }, // threat word (0.92)
-        { word: 'করে', confidence: 0.92, start: 4.6, end: 4.9 },
-        { word: 'সবাইকে', confidence: 0.94, start: 5.0, end: 5.5 },
-        { word: 'মারব', confidence: 0.96, start: 5.6, end: 6.2 }, // threat word (0.88)
+        { word: 'শত্রু', confidence: 0.97, start: 3.9, end: 4.5 }, // threat word (0.80)
+        { word: 'সবাইকে', confidence: 0.94, start: 4.6, end: 5.0 },
+        { word: 'মড়া', confidence: 0.96, start: 5.1, end: 5.5 }, // threat word (0.90)
+        { word: 'বানাবে', confidence: 0.92, start: 5.6, end: 6.2 },
       ],
       A_vol: 0.76,
       speaking: true,
